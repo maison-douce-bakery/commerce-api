@@ -74,7 +74,7 @@ def main() -> int:
         started = time.monotonic()
         try:
             simulator.simulate(run_args)
-        except Exception as error:
+        except Exception as error:  # noqa: BLE001 - the loop logs and retries
             # A failed run is recorded in simulation_runs; keep going with the next one.
             print(f"Run failed: {error}", file=sys.stderr, flush=True)
         sys.stdout.flush()
