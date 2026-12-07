@@ -1,0 +1,3 @@
+[lint.per-file-ignores]
+# The simulator is kept as it is.
+"simulate_operations.py" = ["BLE001", "EXE001", "FURB157", "I001", "ISC004"]
